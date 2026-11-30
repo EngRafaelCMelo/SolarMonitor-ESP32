@@ -1,0 +1,15 @@
+/build/
+/tests/unity/build/
+/sdkconfig
+/tests/unity/sdkconfig
+/sdkconfig.old
+/managed_components/
+/test.log
+/simulator/data/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.elf
+*.bin
+*.map
+.vscode/

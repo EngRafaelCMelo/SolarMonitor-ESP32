@@ -1,0 +1,1 @@
+idf_component_register(SRCS "web_server.c" INCLUDE_DIRS "include" REQUIRES esp_http_server cjson acquisition storage solar_core app_update esp_partition esp_timer EMBED_TXTFILES "${PROJECT_DIR}/web/index.html" "${PROJECT_DIR}/web/app.js" "${PROJECT_DIR}/web/style.css")
